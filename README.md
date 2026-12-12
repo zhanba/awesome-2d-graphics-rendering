@@ -19,6 +19,7 @@
 - [reclutch](https://github.com/jazzfool/reclutch): A strong foundation for building predictable and straight-forward Rust UI toolkits
 - [vizia](https://github.com/vizia/vizia): A declarative GUI library written in Rust
 - [Ribir](https://github.com/RibirX/Ribir): Non-intrusive GUI framework for Rust/WASM
+- [parallax](https://github.com/xuckless/parallax): One GPUI app on desktop, Android, iOS and the web, drawn on the GPU with Metal, Vulkan, Direct3D and WebGPU.
 
 ## 2D Graphic editor
 - [Graphite](https://github.com/GraphiteEditor/Graphite): Open source 2D node-based raster/vector graphics editor
