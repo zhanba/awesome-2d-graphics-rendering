@@ -24,6 +24,7 @@
 ## 2D Graphic editor
 - [Graphite](https://github.com/GraphiteEditor/Graphite): Open source 2D node-based raster/vector graphics editor
 - [Lapce](https://github.com/lapce/lapce): Lightning-fast and Powerful Code Editor written in Rust
+- [DESIGN:OS Studio](https://github.com/jangtrinh/design-os-studio): Free native Rust interface design editor with a GPU-rendered canvas and .fig compatibility
 
 ## 2D renderer
 
