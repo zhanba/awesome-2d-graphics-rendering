@@ -94,3 +94,4 @@
 - [Fonts & Encodings](https://www.oreilly.com/library/view/fonts-encodings/9780596102425/)
 - [Modern text rendering with Linux: Overview](https://mrandri19.github.io/2019/07/24/modern-text-rendering-linux-overview.html)
 - [Rust GUI Infrastructure](http://www.cmyr.net/blog/rust-gui-infra.html)
+- [Why 120 Hz Scrolling Still Stuttered (and Text Blurred) When Building a Mac-to-Mac Remote Desktop (4:2:0 vs 4:2:2 10-bit text clarity)](https://dev.to/pin_pong/why-120-hz-scrolling-still-stuttered-and-text-blurred-when-building-a-mac-to-mac-remote-desktop-ig6)
